@@ -1,6 +1,6 @@
 # 2Dto3D_MatchAnything_coRegistration
 
-Slice-to-volume registration for histology (H&E) ↔ tomographic volumes with a **coarse-to-fine plane search**, using **MatchAnything (ROMA) inference**, based on self-supervised learning DINOv2.  
+Slice-to-volume registration for histology (H&E) ↔ tomographic volumes with a **coarse-to-fine plane search**, using **MatchAnything (ROMA) inference**, based on self-supervised learning DINOv2.
 This repository also includes a **VALIS** workflow to rebuild a 3D histology stack from serial sections prior to slice-to-volume co-registration.
 
 ---
@@ -20,5 +20,6 @@ This repository also includes a **VALIS** workflow to rebuild a 3D histology sta
 
 ### 3D histology reconstruction (serial sections)
 ![3D histology reconstruction](figure/3DSTACK.gif)
+
 
 
